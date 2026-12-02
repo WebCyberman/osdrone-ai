@@ -311,9 +311,9 @@ function draw()
 
     ctx.fillRect(
         5,
-        5,
-        100,
-        115
+        3,
+        90,
+        105
     );
 
     ctx.fillStyle =
@@ -342,32 +342,38 @@ function draw()
 
     ctx.fillText(
         `VX:${drone.vx.toFixed(1)}`,
-        10,
-        45
+        60,
+        15
     );
 
     ctx.fillText(
         `VY:${drone.vy.toFixed(1)}`,
-        10,
-        55
+        60,
+        25
+    );
+
+    ctx.fillText(
+        `VZ:${drone.vz.toFixed(1)}`,
+        60,
+        35
     );
 
     ctx.fillText(
         `TX: ${drone.target_x.toFixed(0)}`,
         10,
-        65
+        45
     );
 
     ctx.fillText(
         `TY: ${drone.target_y.toFixed(0)}`,
         10,
-        75
+        55
     );
 
     ctx.fillText(
         `TZ: ${drone.target_z.toFixed(0)}`,
         10,
-        85
+        65
     );
 
     const distance =
@@ -386,13 +392,13 @@ function draw()
     ctx.fillText(
         `D: ${distance.toFixed(0)}m`,
         10,
-        105
+        95
     );
 
     ctx.fillText(
         `Mode: ${drone.mode}`,
         10,
-        115
+        105
     );
 
     if
@@ -403,7 +409,7 @@ function draw()
         ctx.fillText(
             `Cap : ${drone.heading.toFixed(1)}°`,
             10,
-            95
+            75
         );
     }
 
@@ -419,7 +425,7 @@ function draw()
     ctx.fillText(
         `Target: ${targetAngle.toFixed(0)}°`,
         10,
-        130
+        85
     );
 }
 
