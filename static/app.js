@@ -312,7 +312,7 @@ function draw()
     ctx.fillRect(
         5,
         3,
-        90,
+        95,
         105
     );
 
