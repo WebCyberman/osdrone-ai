@@ -26,6 +26,10 @@ services:
     ports:
       - "8010:8000"
 
+    # with NPM comment ports and activate expose
+    #expose:
+    #  - "8000"
+
     environment:
       TZ: Europe/Paris
       DEBUG: "false"
