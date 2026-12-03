@@ -53,9 +53,14 @@ function worldToMapY(y)
  * Websocket
  */
 
+const wsProtocol =
+    location.protocol === "https:"
+        ? "wss:"
+        : "ws:";
+
 const ws =
     new WebSocket(
-        `ws://${location.host}/ws`
+        `${wsProtocol}//${location.host}/ws`
     );
 
 ws.onmessage =
