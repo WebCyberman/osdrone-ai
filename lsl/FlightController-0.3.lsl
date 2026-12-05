@@ -171,14 +171,18 @@ integer obstacleAhead()
         upHit > 0 ||
         downHit > 0)
     {
-        llOwnerSay("OBSTACLE DETECTE");
+        if(DEBUG)
+        {
+            llOwnerSay("OBSTACLE DETECTE");
 
-        key hitKey = llList2Key(centerRay,0);
+            key hitKey = llList2Key(centerRay,0);
 
-        llOwnerSay(
-            "HitKey=" + (string)hitKey +
-            ", Name=" + llKey2Name(hitKey)
-        );
+            llOwnerSay(
+                "HitKey=" + (string)hitKey +
+                ", Name=" + llKey2Name(hitKey)
+            );
+        }
+
         return TRUE;
     }
 
